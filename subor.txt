@@ -1,1 +1,2 @@
 Toto je textovy subor.
+Druhy riadok
